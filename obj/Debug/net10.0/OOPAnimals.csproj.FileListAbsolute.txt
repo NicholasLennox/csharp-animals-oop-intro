@@ -1,0 +1,14 @@
+C:\Users\Nick\Programming\C#\oopanimals\bin\Debug\net10.0\OOPAnimals.exe
+C:\Users\Nick\Programming\C#\oopanimals\bin\Debug\net10.0\OOPAnimals.deps.json
+C:\Users\Nick\Programming\C#\oopanimals\bin\Debug\net10.0\OOPAnimals.runtimeconfig.json
+C:\Users\Nick\Programming\C#\oopanimals\bin\Debug\net10.0\OOPAnimals.dll
+C:\Users\Nick\Programming\C#\oopanimals\bin\Debug\net10.0\OOPAnimals.pdb
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.AssemblyInfoInputs.cache
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.AssemblyInfo.cs
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.csproj.CoreCompileInputs.cache
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.dll
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\refint\OOPAnimals.dll
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.pdb
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.genruntimeconfig.cache
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\ref\OOPAnimals.dll
