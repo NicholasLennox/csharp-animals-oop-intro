@@ -11,10 +11,10 @@ namespace oopanimals.Animals;
 /// 
 /// Has a name, eats, and can make a sound.
 /// </summary>
-public class Animal
+public abstract class Animal // Abstract classes cant be instantiated, and allows you to have abstract members.
 {
     // State
-    public string Name { get; set; }
+    public string Name { get; } // Changed to read-only style since it should be set once.
 
     // Constructor
     public Animal(string name)
@@ -23,13 +23,13 @@ public class Animal
     }
 
     // Behaviour
-    public string MakeSound()
-    {
-        return $"{Name} makes a sound"; // Quite limited at this level of abstraction
-    }
 
-    public string Eat()
+    // We choose not to have a default implementation for this method, so we mark it abstract. 
+    public abstract void MakeSound();
+
+    // Virtual means a method can be overridden. This provides a default implementation they can choose to do differently when extending.
+    public virtual void Eat()
     {
-        return $"{Name} is eating";
+        Console.WriteLine($"{Name} is eating");
     }
 }

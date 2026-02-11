@@ -1,32 +1,27 @@
 ﻿using oopanimals.Animals;
+using OOPAnimals.Animals;
 
 internal class Program
 {
     private static void Main(string[] args)
     {
-        // Cant really differentiate between types of animals well
-        Animal duck = new Animal("Donald");
-        Animal dog = new Animal("Goofy");
+        // We have some more granularity modelled -> still limited (hint is in the names of the variables)
+        Mammal dog = new("Goofy", true);
+        Mammal shpinxCat = new("Cleo", false);
 
-        // All kinds of animals behave the same
-        Console.WriteLine(duck.Name);
-        Console.WriteLine(duck.Eat());
-        Console.WriteLine(duck.MakeSound());
+        Bird duck = new("Donald", 30);
+        Bird eagle = new("Eagly", 80);
 
-        Console.WriteLine(dog.Name);
-        Console.WriteLine(dog.Eat());
-        Console.WriteLine(dog.MakeSound());
+        // Mammals
+        Console.WriteLine(dog.HasFur);
+        dog.Eat();
+        dog.MakeSound();
+        shpinxCat.NurseYoung();
 
-        /*
-            We need a better model. Lets look to break up our animal types a bit more. 
-            We can go as deep as we wish, but lets start at a single level.
-
-                 Animal
-                /      \
-             Mammal   Bird
-
-            This lets us create some variation in our different animals.
-            We share members (properties, fields, methods) through a concept called INHERITANCE
-        */
+        // Birds
+        Console.WriteLine(duck.WingSpanCm);
+        duck.Eat();
+        eagle.MakeSound();
+        duck.MakeNest();
     }
 }

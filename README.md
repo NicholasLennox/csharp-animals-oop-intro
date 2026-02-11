@@ -1,15 +1,20 @@
-# OOP Basics 1
+# OOP Basics 2 - Intro to inheritance
 
-Looked at modelling animals, started with a simple Animal abstraction. 
+One of the core pillars of OOP is inheritance - the ability to share code via a IS-A relationship.
 
-We model the following:
+A mammal IS A animal
+A bird IS A animal 
 
-Animals have a name. They can eat and make sounds. 
+Thats how you can think about inheritance. 
 
-It is very basic, and also doesn't give us flexibility in what kinds of animals.
+You then get shared access to all the non-private members of the parent class, in this case Animal. 
 
-Are they fish, birds, cats, etc? How many legs do they have? How do they give birth?
+Additionally, we mark Animal as abstract, as it shouldnt have instances created from it (it should be mammals and birds). This also sets the intention of Animal to act as a base class.
 
-The model can be as deep and complex as we want. Which means, we take it one step at a time. 
+We can extend mammal and bird specific state and behaviour in the child classes.
 
-The first split we will create is to differentiate between mammals and birds.
+We also can override methods (including implementing abstract methods) which are marked as virtual in the parent class.
+
+While we modelled deeper, it still does not feel enough. We would like to get to different kinds of mammals, differnt kinds of birds. 
+
+Thats the next step, and this introduces a deep inheritance heirarchy. This has its own problems, and we will see how interfaces help solve some of these modelling problems. 

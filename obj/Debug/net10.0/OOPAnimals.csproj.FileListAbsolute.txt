@@ -12,3 +12,4 @@ C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\refint\OOPAnimals.dll
 C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.pdb
 C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.genruntimeconfig.cache
 C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\ref\OOPAnimals.dll
+C:\Users\Nick\Programming\C#\oopanimals\obj\Debug\net10.0\OOPAnimals.sourcelink.json
