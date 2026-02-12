@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOPAnimals")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cee91d6360298893d154685f22c07f8e5bae8fe0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67d8d2916b54a8486393a1607d3bc75216d3dccf")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOPAnimals")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOPAnimals")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

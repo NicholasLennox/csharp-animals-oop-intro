@@ -8,24 +8,26 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Nick\\.nuget\\packages\\": {}
+    "C:\\Users\\noro-nle\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Nick\\Programming\\C#\\oopanimals\\oopanimals.csproj",
-      "projectName": "oopanimals",
-      "projectPath": "C:\\Users\\Nick\\Programming\\C#\\oopanimals\\oopanimals.csproj",
-      "packagesPath": "C:\\Users\\Nick\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Nick\\Programming\\C#\\oopanimals\\obj\\",
+      "projectUniqueName": "C:\\Users\\noro-nle\\bed-voc\\BED2\\c#\\m1\\d3\\csharp-animals-oop-intro\\OOPAnimals.csproj",
+      "projectName": "OOPAnimals",
+      "projectPath": "C:\\Users\\noro-nle\\bed-voc\\BED2\\c#\\m1\\d3\\csharp-animals-oop-intro\\OOPAnimals.csproj",
+      "packagesPath": "C:\\Users\\noro-nle\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\noro-nle\\bed-voc\\BED2\\c#\\m1\\d3\\csharp-animals-oop-intro\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Nick\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\noro-nle\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {

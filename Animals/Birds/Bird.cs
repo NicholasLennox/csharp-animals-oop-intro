@@ -3,7 +3,10 @@ using oopanimals.Animals;
 
 namespace OOPAnimals.Animals;
 
-public class Bird : Animal
+/// <summary>
+/// Base class for all birds, extends animal
+/// </summary>
+public abstract class Bird : Animal // Becomes abstract, we dont want to create instances on birds anymore
 {
     // Extended state
     public int WingSpanCm { get; }

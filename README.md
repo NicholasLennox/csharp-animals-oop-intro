@@ -1,20 +1,28 @@
-# OOP Basics 2 - Intro to inheritance
+# OOP Basics 3 - Deeper inheritance and other abstractions
 
-One of the core pillars of OOP is inheritance - the ability to share code via a IS-A relationship.
+Our old model failed to capture many nuances of what we are trying to model. 
 
-A mammal IS A animal
-A bird IS A animal 
+So we needed to expand our model to go deeper. 
 
-Thats how you can think about inheritance. 
+We extend mammals to include dogs (and other later) with some extended state. 
+We extend our bird to eagles (and others later) with some extended state. 
 
-You then get shared access to all the non-private members of the parent class, in this case Animal. 
+This means that we have three levels to out inheritance heirarchy:
 
-Additionally, we mark Animal as abstract, as it shouldnt have instances created from it (it should be mammals and birds). This also sets the intention of Animal to act as a base class.
+        Animal
+        /     \
+    Mammal    Bird
+     /           \ 
+   Dog          Eagle
 
-We can extend mammal and bird specific state and behaviour in the child classes.
+While this lets us model more complex relationships - it does become tricky to handle. 
 
-We also can override methods (including implementing abstract methods) which are marked as virtual in the parent class.
+The reason is not so clear from our examples, but what you can notice is that the state and behaviour of the bottom classes (dog, eagle) is split up. 
 
-While we modelled deeper, it still does not feel enough. We would like to get to different kinds of mammals, differnt kinds of birds. 
+Some state and behaviour is encapsulated in the Animal class, some in the Mammal and Bird classes, then some in the Dog and Eagle classes. 
 
-Thats the next step, and this introduces a deep inheritance heirarchy. This has its own problems, and we will see how interfaces help solve some of these modelling problems. 
+It becomes very difficult to extend this further, since you need to keep track of where everything is. 
+We also are missing some key aspects of this model - namely the ability to swim or fly. 
+Some birds can fly, some can swim, etc. Those would require further splitting of types and deeper inheritance heirarchies. This quickly leads to a great deal of complexity. 
+
+Thankfully there is an abstraction inside C# called an interface that solves this issue. The next branch will look at interfaces and how they provide a contract that lets us emulate multiple inheritance. 

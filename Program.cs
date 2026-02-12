@@ -1,27 +1,38 @@
 ﻿using oopanimals.Animals;
 using OOPAnimals.Animals;
+using OOPAnimals.Animals.Birds;
+using OOPAnimals.Animals.Mammals;
 
 internal class Program
 {
     private static void Main(string[] args)
     {
-        // We have some more granularity modelled -> still limited (hint is in the names of the variables)
-        Mammal dog = new("Goofy", true);
-        Mammal shpinxCat = new("Cleo", false);
+        Eagle eagly = new Eagle("Eagly", 100, true);
+        Dog pluto = new Dog("Pluto", "Disney Special", true);
 
-        Bird duck = new("Donald", 30);
-        Bird eagle = new("Eagly", 80);
+        // See how our functionality is split over multiple classes -> this is the issue with multiple levels of inheritance.
+        eagly.MakeSound(); // From animal 
+        eagly.MakeNest(); // From bird
+        eagly.DiveBomb(); // From eagle
 
-        // Mammals
-        Console.WriteLine(dog.HasFur);
-        dog.Eat();
-        dog.MakeSound();
-        shpinxCat.NurseYoung();
+        pluto.MakeSound(); // From animal
+        pluto.NurseYoung(); // From mammal
+        pluto.Play(); // From dog
 
-        // Birds
-        Console.WriteLine(duck.WingSpanCm);
-        duck.Eat();
-        eagle.MakeSound();
-        duck.MakeNest();
+        // Introduction to polymorphic types
+        List<Animal> animals = new List<Animal>();
+        animals.Add(eagly); // An eagle IS A animal
+        animals.Add(pluto); // A dog IS A animal
+
+        foreach (Animal animal in animals)
+        {
+            // Inside this scope, the objects are treated as Animals
+            // This means, only what is on Animal is accessible
+            animal.MakeSound();
+            animal.Eat();
+            // animal.Play(); // -> Doesnt work, Play is a method on Dog, not Animal 
+        }
+
+
     }
 }
