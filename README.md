@@ -8,12 +8,13 @@ We extend mammals to include dogs (and other later) with some extended state.
 We extend our bird to eagles (and others later) with some extended state. 
 
 This means that we have three levels to out inheritance heirarchy:
-
+```
         Animal
         /     \
     Mammal    Bird
      /           \ 
    Dog          Eagle
+```
 
 While this lets us model more complex relationships - it does become tricky to handle. 
 
